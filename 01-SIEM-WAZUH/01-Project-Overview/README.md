@@ -2,29 +2,36 @@ SIEM Deployment, Endpoint Monitoring and Threat Detection
 
  Project Description
  
-This project demonstrates the deployment and configuration of a Security Information and Event Management (SIEM) solution using Wazuh in a simulated cybersecurity lab environment.
-The project was designed to establish centralized security monitoring across multiple endpoints, enabling the collection, analysis and correlation of security events from Windows and Linux systems.
-Using Wazuh, I configured endpoint agents, monitored system activities, investigated security alerts and examined suspicious events to understand how security threats can be identified and investigated within a Security Operations Centre (SOC).
-The lab environment was deployed using Oracle VirtualBox, Ubuntu Linux and Docker, with Windows and Linux endpoints connected to the Wazuh manager.
+ This project demonstrates the deployment and configuration of a Security Information and Event Management (SIEM) solution using Wazuh in a simulated cybersecurity lab environment.
+ The project was designed to establish centralized security monitoring across multiple endpoints, enabling the collection, analysis and correlation of security events from Windows and Linux systems.
+ Using Wazuh, I configured endpoint agents, monitored system activities, investigated security alerts and examined suspicious events to understand how security threats can be identified and investigated within a Security Operations Centre (SOC).
+ The lab environment was deployed using Oracle VirtualBox, Ubuntu Linux and Docker, with Windows and Linux endpoints connected to the Wazuh manager.
 
  Project Objectives
-The major objectives of this project were to:
-Deploy and configure the Wazuh SIEM platform.
-Establish a centralized security monitoring environment.
-Integrate Windows and Linux endpoints with the Wazuh manager.
-Collect and monitor endpoint security logs.
-Detect suspicious activities and authentication failures.
-Demonstrate File Integrity Monitoring (FIM).
-Investigate generated security alerts.
-Understand security event analysis and incident response procedures.
-Develop practical SOC Analyst skills through hands-on investigation
+ 
+ The major objectives of this project were to:
+  Deploy and configure the Wazuh SIEM platform.
+  Establish a centralized security monitoring environment.
+  Integrate Windows and Linux endpoints with the Wazuh manager.
+  Collect and monitor endpoint security logs.
+  Detect suspicious activities and authentication failures.
+  Demonstrate File Integrity Monitoring (FIM).
+  Investigate generated security alerts.
+  Understand security event analysis and incident response procedures.
+  Develop practical SOC Analyst skills through hands-on investigation
 
 Tools 
-Wazuh SIEM: Centralized security monitoring and threat detection
+
+ Wazuh SIEM: Centralized security monitoring and threat detection
+ 
 Ubuntu Linux:	Wazuh manager and Linux endpoint environment
+
 Windows 11:	Windows endpoint monitoring
+
 Kali Linux:	Security testing and investigation workstation
+
 Docker:	Containerized Wazuh deployment
+
 Oracle VirtualBox:	Virtual lab environment
 
 
