@@ -49,7 +49,7 @@ Check IP configuration
 ip addr
 
 Test network connectivity
-ping 192.168.56.5
+ping 192.168.xx.x
 
 Check Docker containers
 docker ps
