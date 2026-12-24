@@ -3,21 +3,33 @@ SIEM Deployment, Endpoint Monitoring and Threat Detection
  Project Description
  
  This project demonstrates the deployment and configuration of a Security Information and Event Management (SIEM) solution using Wazuh in a simulated cybersecurity lab environment.
+ 
  The project was designed to establish centralized security monitoring across multiple endpoints, enabling the collection, analysis and correlation of security events from Windows and Linux systems.
+ 
  Using Wazuh, I configured endpoint agents, monitored system activities, investigated security alerts and examined suspicious events to understand how security threats can be identified and investigated within a Security Operations Centre (SOC).
+ 
  The lab environment was deployed using Oracle VirtualBox, Ubuntu Linux and Docker, with Windows and Linux endpoints connected to the Wazuh manager.
 
  Project Objectives
  
  The major objectives of this project were to:
+ 
   Deploy and configure the Wazuh SIEM platform.
+  
   Establish a centralized security monitoring environment.
+  
   Integrate Windows and Linux endpoints with the Wazuh manager.
+  
   Collect and monitor endpoint security logs.
+  
   Detect suspicious activities and authentication failures.
+  
   Demonstrate File Integrity Monitoring (FIM).
+  
   Investigate generated security alerts.
+  
   Understand security event analysis and incident response procedures.
+  
   Develop practical SOC Analyst skills through hands-on investigation
 
 Tools 
@@ -36,17 +48,29 @@ Oracle VirtualBox:	Virtual lab environment
 
 
  Practical Activities
+ 
 The following activities formed the foundation of the SIEM deployment project:
+
 Prepared a virtual cybersecurity lab using Oracle VirtualBox.
+
 Configured Ubuntu Linux as the Wazuh server environment.
+
 Deployed Wazuh using Docker.
+
 Accessed the Wazuh dashboard through a web browser.
+
 Configured Windows and Linux endpoint agents.
+
 Connected endpoints to the Wazuh manager.
+
 Verified agent connectivity and security event ingestion.
+
 Monitored authentication failures and suspicious login activities.
+
 Tested File Integrity Monitoring by modifying and deleting monitored files.
+
 Examined generated alerts through the Wazuh dashboard.
+
 Investigated security events and documented findings.
 
  Commands Used
