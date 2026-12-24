@@ -31,6 +31,7 @@ SIEM Deployment, Endpoint Monitoring and Threat Detection
   Understand security event analysis and incident response procedures.
   
   Develop practical SOC Analyst skills through hands-on investigation
+  
 
 Tools 
 
@@ -50,27 +51,16 @@ Oracle VirtualBox:	Virtual lab environment
  Practical Activities
  
 The following activities formed the foundation of the SIEM deployment project:
-
 Prepared a virtual cybersecurity lab using Oracle VirtualBox.
-
 Configured Ubuntu Linux as the Wazuh server environment.
-
 Deployed Wazuh using Docker.
-
 Accessed the Wazuh dashboard through a web browser.
-
 Configured Windows and Linux endpoint agents.
-
 Connected endpoints to the Wazuh manager.
-
 Verified agent connectivity and security event ingestion.
-
 Monitored authentication failures and suspicious login activities.
-
 Tested File Integrity Monitoring by modifying and deleting monitored files.
-
 Examined generated alerts through the Wazuh dashboard.
-
 Investigated security events and documented findings.
 
  Commands Used
