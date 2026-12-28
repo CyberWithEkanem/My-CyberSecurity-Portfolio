@@ -1,6 +1,6 @@
 # Threat Simulation and Security Testing
 
-## 1. Project Description
+### Overview
 
 This section documents the controlled security testing activities performed within the Wazuh SIEM laboratory environment.
 
@@ -10,35 +10,40 @@ Several security scenarios were examined, including SSH authentication failures,
 
 These exercises provided practical exposure to security event generation, alert monitoring and defensive security investigation.
 
-## 2. Objectives
+### Objectives
 
 The objectives of the threat simulation exercises were to:
 
-- Generate controlled security events within the lab environment.
-- Test Wazuh endpoint monitoring capabilities.
-- Observe failed authentication attempts.
-- Evaluate File Integrity Monitoring.
-- Investigate Windows Security Event ID 4625.
-- Examine security event-log activities.
-- Understand how security alerts support SOC investigations.
-- Document evidence and observations from each scenario.
+1. Generate controlled security events within the lab environment.
 
-## 3. Tools and Technologies
+2. Test Wazuh endpoint monitoring capabilities.
 
-| Tool | Purpose |
-|---|---|
-| Wazuh SIEM | Security monitoring and alert detection |
-| Ubuntu Linux | Linux endpoint testing |
-| Windows 11 | Windows security event testing |
-| Kali Linux | Security testing workstation |
-| SSH | Remote authentication testing |
-| Windows Event Viewer | Windows event investigation |
-| Docker | Wazuh deployment |
-| VirtualBox | Isolated testing environment |
+3. Observe failed authentication attempts.
 
-## 4. Practical Threat Simulation Activities
+4. Evaluate File Integrity Monitoring.
 
-### Scenario 1: SSH Authentication Failures
+5. Investigate Windows Security Event ID 4625.
+
+6. Examine security event-log activities.
+
+7. Understand how security alerts support SOC investigations.
+
+8. Document evidence and observations from each scenario.
+
+### Components
+
+1. Wazuh SIEM: Security monitoring and alert detection
+2. Ubuntu Linux: Linux endpoint testing
+3. Windows 11: Windows security event testing
+4. Kali Linux: Security testing workstation
+5. SSH: Remote authentication testing
+6. Windows Event Viewer: Windows event investigation
+7. Docker: Wazuh deployment
+8. VirtualBox: Isolated testing environment 
+
+### Practical Threat Simulation 
+
+##### SSH Brute-Force Attack
 
 **Objective:** Examine how unsuccessful SSH authentication attempts are recorded and monitored.
 
