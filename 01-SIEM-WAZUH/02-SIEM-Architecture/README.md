@@ -1,6 +1,6 @@
-SIEM Architecture and Network Topology
+# SIEM Architecture and Network Topology
 
- Architecture Overview
+ ### Architecture Overview
 
 The SIEM lab environment was designed using Oracle VirtualBox to create an isolated cybersecurity testing environment.
 
@@ -10,93 +10,118 @@ The Wazuh platform was deployed on Ubuntu Linux using Docker. The deployment inc
 
 The endpoints communicated with the Wazuh Manager, allowing security events to be collected, analysed and monitored centrally.
 
-Lab Infrastructure
+### Components
 
-Components
+1. Wazuh Server (Ubuntu Linux 26.04.1 LTS): SIEM server
+   
+2. Windows Endpoint (Windows 11): Endpoint monitoring 
 
-Wazuh Server (Ubuntu Linux 26.04.1 LTS): SIEM server 
-Windows Endpoint (Windows 11): Endpoint monitoring 
-Linux Endpoint (Ubuntu Linux): Endpoint monitoring 
-Security Workstation (Kali Linux): Security testing and investigation 
-Oracle VirtualBox: Virtual lab infrastructure 
-Container (Docker): Wazuh deployment 
+3. Linux Endpoint (Ubuntu Linux): Endpoint monitoring 
 
-Network Configuration
+4. Security Workstation (Kali Linux): Security testing and investigation 
+
+5. Oracle VirtualBox: Virtual lab infrastructure 
+
+6. Container (Docker): Wazuh deployment 
+
+### Network Configuration
 
 The lab used a VirtualBox Host-Only Network to facilitate communication between the virtual machines.
 
 The following IP addresses were configured:
-Wazuh Server: 192.168.xx.5 
-Kali Linux: 192.168.xx.6 
-Ubuntu Endpoint: 192.168.xx.9 
-Windows 11 Endpoint: 192.168.xx.1
+
+1. Wazuh Server: 192.168.xx.5 
+
+2. Kali Linux: 192.168.xx.6 
+
+3. Ubuntu Endpoint: 192.168.xx.9 
+
+4. Windows 11 Endpoint: 192.168.xx.1
 
 Network: 192.168.xx.0/24
 
 The Host-Only Network enabled communication between the lab systems, while NAT was used where required for external network access.
   
-Data Flow and Communication
+### Data Flow and Communication
 
 The architecture followed this general workflow:
- Windows and Ubuntu endpoints generated system and security events.
- Wazuh agents collected relevant events from the endpoints.
- The Wazuh Manager received and analysed the collected security information.
- The Wazuh Indexer stored and indexed the processed security data.
- The Wazuh Dashboard provided a centralized interface for reviewing alerts and monitoring activities.
- The security analyst investigated suspicious events and documented findings.
+
+ 1. Windows and Ubuntu endpoints generates system and security events.
+    
+ 2. Wazuh agents collects all relevant events from the endpoints.
+
+ 3. The Wazuh Manager receives and analyses the collected security information.
+
+ 4. The Wazuh Indexer stores and indexes the processed security data.
+ 
+ 5. The Wazuh Dashboard provides a centralized interface for reviewing alerts and monitoring activities.
+ 
+ 6. Then the security analyst (myself) investigates suspicious events and documentes findings.
 
 Kali Linux was used as the security testing workstation to support lab activities and investigations.
 
-Architecture Components
+### Architecture Components
 
-Wazuh Manager
+1. Wazuh Manager:
 Responsible for receiving endpoint data, analysing security events and generating alerts based on configured detection rules.
 
-Wazuh Indexer
+2. Wazuh Indexer:
 Responsible for storing and indexing security information to support searches and analysis.
 
-Wazuh Dashboard
+3. Wazuh Dashboard:
 Provides the graphical interface used to monitor endpoints, review alerts and investigate security events.
 
-Windows and Linux Endpoints
+4. Windows and Linux Endpoints:
 Generate system and security events that are collected by their respective Wazuh agents.
 
-Kali Linux
+5. Kali Linux:
 Provides a dedicated environment for security testing and investigation activities.
 
-Screenshots and Evidence
+### Screenshots and Evidence
 
 The following evidence will be included:
 
-VirtualBox virtual machine configuration.
-Ubuntu Wazuh server network configuration.
-Kali Linux network configuration.
-Ubuntu endpoint network configuration.
-Wazuh Dashboard overview.
-Connected endpoint agents.
-Network connectivity verification.
+1. VirtualBox virtual machine configuration.
+   
+2. Ubuntu Wazuh server network configuration.
+   
+3. Kali Linux network configuration.
+   
+4. Ubuntu endpoint network configuration.
+   
+5. Wazuh Dashboard overview.
+   
+6. Connected endpoint agents.
+   
+7. Network connectivity verification.
 
-Findings and Recommendations
+## Findings and Recommendations
 
-Findings
+### Findings:
 
-The lab architecture established a centralized security monitoring environment capable of collecting and analysing events from multiple operating systems.
+1. The lab architecture established a centralized security monitoring environment capable of collecting and analysing events from multiple operating systems.
 
-The Host-Only Network enabled communication between the virtual machines, while Docker provided the containerized environment for deploying the Wazuh components.
+2. The Host-Only Network enabled communication between the virtual machines, while Docker provided the containerized environment for deploying the Wazuh components.
 
-The architecture demonstrated how centralized SIEM infrastructure can improve security visibility across different endpoints.
+3. The architecture demonstrated how centralized SIEM infrastructure can improve security visibility across different endpoints.
 
-Recommendations
+### Recommendations:
 
- Maintain proper network segmentation.
- Restrict access to the Wazuh Dashboard.
- Use secure authentication credentials.
- Monitor communication between endpoints and the SIEM server.
- Regularly update operating systems and security components.
- Maintain backups of important security configurations.
- Review endpoint connectivity and agent health regularly.
+1. Maintain proper network segmentation.
 
-Lessons Learned
+2. Restrict access to the Wazuh Dashboard.
+ 
+3. Use secure authentication credentials.
+ 
+4. Monitor communication between endpoints and the SIEM server.
+ 
+5. Regularly update operating systems and security components.
+ 
+6. Maintain backups of important security configurations.
+ 
+7. Review endpoint connectivity and agent health regularly.
+
+### Lessons Learned
 
 This project improved my understanding of SIEM architecture, network communication, endpoint integration and centralized security monitoring.
 
@@ -105,8 +130,3 @@ I gained practical knowledge of how different operating systems can be connected
 It also strengthened my understanding of virtualization, Docker-based deployment and network troubleshooting.
 
 
-Project: SIEM Deployment and Endpoint Monitoring
-
-Section: Architecture and Network Topology
-
-Focus: Network Security | SIEM Infrastructure | Endpoint Monitoring | SOC Operations
