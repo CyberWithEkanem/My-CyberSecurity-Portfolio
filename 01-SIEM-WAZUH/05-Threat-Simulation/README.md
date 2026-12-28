@@ -137,25 +137,25 @@ Security Significance: Monitoring security event logs helps investigators identi
 T1070.001 – Clear Windows Event Logs, where the event evidence confirms that the logs were cleared.
 
 
-### 5. Commands and Investigation Tools
+### Commands and Investigation Tools
 
-##### Linux Authentication Log Investigation
+##### 1. Linux Authentication Log Investigation
 
 "sudo tail -f /var/log/auth.log" was used to monitor authentication-related events on Ubuntu systems.
 
-##### Wazuh Agent Log Investigation
+##### 2. Wazuh Agent Log Investigation
 
 "sudo tail -f /var/ossec/logs/ossec.log" was used to inspect Wazuh agent operational logs.
 
-##### Windows Service Verification (Powershell)
+##### 3. Windows Service Verification (Powershell)
 
 "Get-Service WazuhSvc" was used to verify the Windows Wazuh agent service status.
 
-##### Windows Event Investigation
+##### 4. Windows Event Investigation
 
 Windows Event Viewer was used to inspect Security logs and investigate Event ID 4625.
 
-##### Wazuh Dashboard
+##### 5. Wazuh Dashboard
 
 The dashboard was used to review generated alerts, examine event details and investigate endpoint security activities.
 
