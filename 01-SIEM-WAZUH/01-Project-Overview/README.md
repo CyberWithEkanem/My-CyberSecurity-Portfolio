@@ -1,6 +1,6 @@
-SIEM Deployment, Endpoint Monitoring and Threat Detection
+## SIEM Deployment, Endpoint Monitoring and Threat Detection
 
- Project Description
+## Project Description
  
  This project demonstrates the deployment and configuration of a Security Information and Event Management (SIEM) solution using Wazuh in a simulated cybersecurity lab environment.
  
@@ -10,7 +10,7 @@ SIEM Deployment, Endpoint Monitoring and Threat Detection
  
  The lab environment was deployed using Oracle VirtualBox, Ubuntu Linux and Docker, with Windows and Linux endpoints connected to the Wazuh manager.
 
- Project Objectives
+ ## Project Objectives
  
   The major objectives of this project were to:
  
@@ -33,7 +33,7 @@ SIEM Deployment, Endpoint Monitoring and Threat Detection
  9. Develop practical SOC Analyst skills through hands-on investigation
   
 
-Tools 
+## Components Involved 
 
  1. Wazuh SIEM: Centralized security monitoring and threat detection
  
@@ -49,7 +49,7 @@ Tools
 
 
 
- Practical Activities
+## Practical Activities
  
  The following activities formed the foundation of the SIEM deployment project:
 
@@ -76,7 +76,7 @@ Tools
 11. Investigated security events and documented findings.
 
  
- Commands Used
+ ## Commands Used
  
 Important commands used during the lab included:
 
@@ -106,25 +106,27 @@ Important commands used during the lab included:
 
 These commands helped with network troubleshooting, container monitoring, endpoint verification and service administration.
 
- Screenshots and Evidence
+
+ ## Screenshots and Evidence
  
 Practical evidence will be documented in the Screenshots folder, including:
 
-Wazuh dashboard overview.
+1. Wazuh dashboard overview.
 
-Wazuh manager deployment.
+2. Wazuh manager deployment.
 
-Connected Windows and Linux agents.
+3. Connected Windows and Linux agents.
 
-Security event monitoring.
+4. Security event monitoring.
 
-Failed authentication alerts.
+5. Failed authentication alerts.
 
-File Integrity Monitoring events.
+6. File Integrity Monitoring events.
 
-Relevant terminal commands and outputs.
+7. Relevant terminal commands and outputs.
 
 Screenshots will demonstrate the actual configuration, monitoring and investigation activities performed during the project.
+
 
 Findings and Recommendations
 
