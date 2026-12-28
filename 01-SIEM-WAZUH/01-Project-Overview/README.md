@@ -11,73 +11,75 @@ SIEM Deployment, Endpoint Monitoring and Threat Detection
  The lab environment was deployed using Oracle VirtualBox, Ubuntu Linux and Docker, with Windows and Linux endpoints connected to the Wazuh manager.
 
  Project Objectives
+ 
   The major objectives of this project were to:
  
-   Deploy and configure the Wazuh SIEM platform.
+ 1. Deploy and configure the Wazuh SIEM platform.
   
-   Establish a centralized security monitoring environment.
+ 2. Establish a centralized security monitoring environment.
   
-   Integrate Windows and Linux endpoints with the Wazuh manager.
+ 3. Integrate Windows and Linux endpoints with the Wazuh manager.
   
-   Collect and monitor endpoint security logs.
+ 4. Collect and monitor endpoint security logs.
   
-   Detect suspicious activities and authentication failures.
+ 5. Detect suspicious activities and authentication failures.
   
-   Demonstrate File Integrity Monitoring (FIM).
+ 6. Demonstrate File Integrity Monitoring (FIM).
   
-   Investigate generated security alerts.
+ 7. Investigate generated security alerts.
   
-   Understand security event analysis and incident response procedures.
+ 8. Understand security event analysis and incident response procedures.
   
-   Develop practical SOC Analyst skills through hands-on investigation
+ 9. Develop practical SOC Analyst skills through hands-on investigation
   
 
 Tools 
 
-  Wazuh SIEM: Centralized security monitoring and threat detection
+ 1. Wazuh SIEM: Centralized security monitoring and threat detection
  
-  Ubuntu Linux:	Wazuh manager and Linux endpoint environment
+ 2. Ubuntu Linux:	Wazuh manager and Linux endpoint environment
  
-  Windows 11:	Windows endpoint monitoring
+ 3. Windows 11:	Windows endpoint monitoring
 
-  Kali Linux:	Security testing and investigation workstation
+ 4. Kali Linux:	Security testing and investigation workstation
 
-  Docker:	Containerized Wazuh deployment
+ 5. Docker:	Containerized Wazuh deployment
 
-  Oracle VirtualBox:	Virtual lab environment
+ 6. Oracle VirtualBox:	Virtual lab environment
 
 
 
  Practical Activities
+ 
  The following activities formed the foundation of the SIEM deployment project:
 
+1. Prepared a virtual cybersecurity lab using Oracle VirtualBox.
 
-  Prepared a virtual cybersecurity lab using Oracle VirtualBox.
+2. Configured Ubuntu Linux as the Wazuh server environment.
 
-  Configured Ubuntu Linux as the Wazuh server environment.
+3. Deployed Wazuh using Docker.
 
-  Deployed Wazuh using Docker.
+4. Accessed the Wazuh dashboard through a web browser.
 
-  Accessed the Wazuh dashboard through a web browser.
+5. Configured Windows and Linux endpoint agents.
 
-  Configured Windows and Linux endpoint agents.
+6. Connected endpoints to the Wazuh manager.
 
-  Connected endpoints to the Wazuh manager.
+7. Verified agent connectivity and security event ingestion.
 
-  Verified agent connectivity and security event ingestion.
+8. Monitored authentication failures and suspicious login activities.
 
-  Monitored authentication failures and suspicious login activities.
+9. Tested File Integrity Monitoring by modifying and deleting monitored files.
 
-  Tested File Integrity Monitoring by modifying and deleting monitored files.
+10. Examined generated alerts through the Wazuh dashboard.
 
-  Examined generated alerts through the Wazuh dashboard.
-
-  Investigated security events and documented findings.
+11. Investigated security events and documented findings.
 
  
  Commands Used
  
 Important commands used during the lab included:
+
 Check IP configuration
 ip addr
 
