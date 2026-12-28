@@ -22,7 +22,7 @@ The objectives of the installation were to:
 
   1. Prepare an Ubuntu server for SIEM deployment.
   
-  2.Install and configure Docker.
+  2. Install and configure Docker.
   
   3. Deploy Wazuh using Docker containers.
   
@@ -46,46 +46,40 @@ The objectives of the installation were to:
   
   5. Google Chrome: Wazuh Dashboard access 
 
-### Practical Installation Activities
-
-Prepare the Ubuntu Server
+### Installation Process: 
 
   Ubuntu Linux was configured as the central Wazuh server.
+  
   The server was allocated system resources within Oracle VirtualBox and configured with network connectivity.
 
-Install Docker
-
   Docker was installed to provide the container environment required for Wazuh deployment.
+  
   Docker installation was verified using: docker --version
+  
   Docker Compose was checked using: docker compose version
 
-Prepare the Wazuh Deployment Files
-
   The official Wazuh Docker deployment files were obtained from the Wazuh GitHub repository.
-  Repository command for the 4.14 release: git clone https://github.com/wazuh/wazuh-docker.git -b v4.14.0
+  
+  Repository command for the 4.14 release: git clone https://github.com/wazuh/wazuh-docker.git -b v4.14.0.
+  
   The single-node deployment configuration was used for the lab environment.
 
-Deploy Wazuh Containers
-
   The Docker Compose configuration was used to start the Wazuh components: 
-  "docker compose -f single-node/docker-compose.yml up -d"
-  This starts the configured Wazuh containers in detached mode.
+  
+  "docker compose -f single-node/docker-compose.yml up -d" starts the configured Wazuh containers in detached mode.
 
-Verify Container Deployment
+  The "docker ps" command was used to inspect running containers 
 
-The "docker ps" command was used to inspect running containers 
+  The deployment was expected to include Wazuh Manager, Wazuh Indexer, Wazuh Dashboard.
 
-The deployment was expected to include Wazuh Manager, Wazuh Indexer, Wazuh Dashboard.
-Container status was checked to confirm that the services were running.
-
-Access the Wazuh Dashboard
+  Container status was checked to confirm that the services were running.
 
   The Wazuh Dashboard was accessed through a web browser using the server's configured address and dashboard port.
+  
   The dashboard provided access to security monitoring, agent management, security alerts and event analysis.
 
-Verify Wazuh Functionality
-
   After deployment, the Wazuh environment was inspected to verify that its major components were operational.
+  
   Further testing involved connecting endpoint agents and confirming that security events were being received.
 
 ### Commands used 
@@ -112,19 +106,22 @@ Verify Wazuh Functionality
 
   During the deployment process, several technical challenges required troubleshooting.
 
-Challenge 1: Wazuh Service Status
+1. Wazuh Service Status
 
   Initial installation attempts using the host-based installation method did not produce the intended active services.
+  
   Resolution: The deployment approach was changed to Docker-based installation.
 
-Challenge 2: Disk Space
+2. Disk Space
 
   Insufficient available disk space affected the deployment process.
+  
   Resolution: Available storage was investigated and the environment was adjusted to allow the Docker containers to operate.
 
-Challenge 3: Dashboard Access
+3. Dashboard Access
 
   The Wazuh Dashboard required successful communication with the supporting Wazuh components.
+  
   Resolution: Container status and service logs were checked to troubleshoot the deployment.
 
 ### Screenshots and Evidence
