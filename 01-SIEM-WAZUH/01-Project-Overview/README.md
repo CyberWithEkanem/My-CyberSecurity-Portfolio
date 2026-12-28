@@ -1,6 +1,6 @@
 ## SIEM Deployment, Endpoint Monitoring and Threat Detection
 
-## Project Description
+# Project Description
  
  This project demonstrates the deployment and configuration of a Security Information and Event Management (SIEM) solution using Wazuh in a simulated cybersecurity lab environment.
  
@@ -10,7 +10,7 @@
  
  The lab environment was deployed using Oracle VirtualBox, Ubuntu Linux and Docker, with Windows and Linux endpoints connected to the Wazuh manager.
 
- ## Project Objectives
+ # Project Objectives
  
   The major objectives of this project were to:
  
@@ -33,7 +33,7 @@
  9. Develop practical SOC Analyst skills through hands-on investigation
   
 
-## Components Involved 
+# Components Involved 
 
  1. Wazuh SIEM: Centralized security monitoring and threat detection
  
@@ -49,7 +49,7 @@
 
 
 
-## Practical Activities
+# Practical Activities
  
  The following activities formed the foundation of the SIEM deployment project:
 
@@ -76,7 +76,7 @@
 11. Investigated security events and documented findings.
 
  
- ## Commands Used
+ # Commands Used
  
 Important commands used during the lab included:
 
@@ -107,7 +107,7 @@ Important commands used during the lab included:
 These commands helped with network troubleshooting, container monitoring, endpoint verification and service administration.
 
 
- ## Screenshots and Evidence
+ # Screenshots and Evidence
  
 Practical evidence will be documented in the Screenshots folder, including:
 
@@ -128,9 +128,9 @@ Practical evidence will be documented in the Screenshots folder, including:
 Screenshots will demonstrate the actual configuration, monitoring and investigation activities performed during the project.
 
 
-Findings and Recommendations
+# Findings and Recommendations
 
-Findings:
+# Findings:
 
 1. The project demonstrated the importance of centralized security monitoring in identifying suspicious activities across multiple endpoints.
 
@@ -138,7 +138,7 @@ Findings:
 
 3. The lab also demonstrated how security logs can support investigations by providing evidence of activities occurring within monitored systems.
 
-Recommendations:
+# Recommendations:
 
 1. Implement continuous endpoint monitoring.
   
@@ -156,7 +156,7 @@ Recommendations:
 
 8. Regularly update operating systems and security tools.
 
-Lessons Learned
+# Lessons Learned
 
 Through this project, I developed practical knowledge of SIEM deployment, endpoint integration, centralized log monitoring and security event investigation.
 
