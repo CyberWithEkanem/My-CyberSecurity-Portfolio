@@ -92,15 +92,13 @@ The objectives of the installation were to:
  
   4. docker ps -a: Lists all containers 
  
-  5. docker logs CONTAINER_NAME: Displays container logs 
- 
-  6. docker compose up -d: Starts configured containers 
+  5. docker compose up -d: Starts configured containers 
 
-  7. docker compose down: Stops and removes containers in the Compose project 
+  6. docker compose down: Stops and removes containers in the Compose project 
  
-  8. ip addr: Displays network interface information 
+  7. ip addr: Displays network interface information 
  
-  9. df -h: Checks available disk space 
+  8. df -h: Checks available disk space 
 
 ### Installation Challenges and Troubleshooting
 
