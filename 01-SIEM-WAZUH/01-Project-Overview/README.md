@@ -150,7 +150,7 @@ Screenshots will demonstrate the actual configuration, monitoring and investigat
 
 5. Maintain secure configurations across Windows and Linux endpoints.
 
-6.Monitor critical files and directories for unauthorized changes.
+6. Monitor critical files and directories for unauthorized changes.
 
 7. Establish incident response procedures.
 
