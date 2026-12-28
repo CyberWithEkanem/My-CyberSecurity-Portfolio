@@ -45,15 +45,16 @@ The objectives of the threat simulation exercises were to:
 
 ##### SSH Brute-Force Attack
 
-**Objective:** Examine how unsuccessful SSH authentication attempts are recorded and monitored.
+###### Objective: 
+Examine how unsuccessful SSH authentication attempts are recorded and monitored.
 
-**Activities:**
+###### Process:
 
-- Used the Ubuntu endpoint as the controlled testing environment.
-- Generated unsuccessful SSH authentication attempts.
-- Examined authentication-related system logs.
-- Reviewed the corresponding events in the Wazuh Dashboard.
-- Investigated the failed authentication alerts.
+1. Used the Ubuntu endpoint as the controlled testing environment.
+2. Generated unsuccessful SSH authentication attempts.
+3. Examined authentication-related system logs.
+4. Reviewed the corresponding events in the Wazuh Dashboard.
+5. Investigated the failed authentication alerts.
 
 **Expected Security Observation:**
 
