@@ -33,22 +33,30 @@ The objectives of the threat simulation exercises were to:
 ### Components
 
 1. Wazuh SIEM: Security monitoring and alert detection
+
 2. Ubuntu Linux: Linux endpoint testing
+
 3. Windows 11: Windows security event testing
+
 4. Kali Linux: Security testing workstation
+
 5. SSH: Remote authentication testing
+
 6. Windows Event Viewer: Windows event investigation
+
 7. Docker: Wazuh deployment
+
 8. VirtualBox: Isolated testing environment 
 
 ### Practical Threat Simulation 
 
-##### SSH Brute-Force Attack
+##### 1. SSH Brute-Force Attack
 
 ###### Objective: 
+
 Examine how unsuccessful SSH authentication attempts are recorded and monitored.
 
-###### Process:
+###### Steps taken:
 
 1. Used the Ubuntu endpoint as the controlled testing environment.
 2. Generated unsuccessful SSH authentication attempts.
@@ -56,155 +64,158 @@ Examine how unsuccessful SSH authentication attempts are recorded and monitored.
 4. Reviewed the corresponding events in the Wazuh Dashboard.
 5. Investigated the failed authentication alerts.
 
-**Expected Security Observation:**
+###### Security Observations:
 
 Repeated unsuccessful authentication attempts may indicate password guessing or unauthorized access attempts.
 
-**Relevant MITRE ATT&CK Technique:**
+###### Relevant MITRE ATT&CK Technique:
 
 T1110.001 – Password Guessing, where repeated password-guessing activity is established by the evidence.
 
-### Scenario 2: File Integrity Monitoring
+##### 2. File Integrity Monitoring
 
-**Objective:** Evaluate Wazuh's ability to detect changes to monitored files and directories.
+###### Objective:
 
-**Activities:**
+Evaluate Wazuh's ability to detect changes to monitored files and directories.
 
-- Used a monitored endpoint.
-- Created or selected a test file within a monitored directory.
-- Modified the test file.
-- Deleted the test file.
-- Reviewed the resulting File Integrity Monitoring events in Wazuh.
+###### Steps taken:
 
-**Observed Security Events:**
+1. Used a monitored endpoint.
+2. Created or selected a test file within a monitored directory.
+3. Modified the test file.
+4. Deleted the test file.
+5. Reviewed the resulting File Integrity Monitoring events in Wazuh.
 
-The Wazuh Dashboard displayed file-related security events, including:
+###### Observed Security Events:
 
-- File deleted.
-- Integrity checksum changed.
+The Wazuh Dashboard displayed file-related security events, including: File deleted, Integrity checksum changed.
 
-**Security Significance:**
+Security Significance: File Integrity Monitoring helps identify unauthorized or unexpected changes to important system files and directories.
 
-File Integrity Monitoring helps identify unauthorized or unexpected changes to important system files and directories.
+##### 3. Windows Authentication Failures
 
-### Scenario 3: Windows Authentication Failures
+###### Objective:
 
-**Objective:** Investigate failed Windows authentication attempts through Wazuh.
+Investigate failed Windows authentication attempts through Wazuh.
 
-**Activities:**
+###### Steps taken:
 
-- Used the Windows endpoint for controlled authentication testing.
-- Generated unsuccessful logon attempts.
-- Opened Windows Security logs.
-- Examined Event ID 4625.
-- Reviewed the corresponding security events in Wazuh.
+1. Used the Windows endpoint for controlled authentication testing.
+2. Generated unsuccessful logon attempts.
+3. Opened Windows Security logs.
+4. Examined Event ID 4625.
+5. Reviewed the corresponding security events in Wazuh.
 
-**Observed Event:**
+###### Observed Event:
 
 Windows Security Event ID 4625 – An account failed to log on.
 
-**Security Significance:**
+Security Significance: Repeated failed logon events may indicate password guessing, account misuse or unauthorized access attempts.
 
-Repeated failed logon events may indicate password guessing, account misuse or unauthorized access attempts.
-
-**Relevant MITRE ATT&CK Technique:**
+###### Relevant MITRE ATT&CK Technique:
 
 T1110 – Brute Force, when the evidence supports repeated credential-guessing activity.
 
-### Scenario 4: Windows Security Event-Log Monitoring
+##### 4. Windows Security Event-Log Monitoring
 
-**Objective:** Understand how Wazuh monitors security-related event-log activities.
+##### Objective: 
 
-**Activities:**
+Understand how Wazuh monitors security-related event-log activities.
 
-- Examined Windows Security event logs.
-- Preserved a backup of the Security event log as Security_Backup.evtx.
-- Conducted a controlled event-log monitoring exercise.
-- Reviewed the generated security events in Wazuh.
-- Examined the available evidence for event-log clearing activity.
+###### Steps taken:
 
-**Security Significance:**
+1. Examined Windows Security event logs.
+2. Preserved a backup of the Security event log as Security_Backup.evtx.
+3. Conducted a controlled event-log monitoring exercise.
+4. Reviewed the generated security events in Wazuh.
+5. Examined the available evidence for event-log clearing activity.
 
-Monitoring security event logs helps investigators identify suspicious activity, including potential attempts to remove or interfere with security evidence.
+Security Significance: Monitoring security event logs helps investigators identify suspicious activity, including potential attempts to remove or interfere with security evidence.
 
-**Relevant MITRE ATT&CK Technique:**
+###### Relevant MITRE ATT&CK Technique:
 
 T1070.001 – Clear Windows Event Logs, where the event evidence confirms that the logs were cleared.
 
-## 5. Commands and Investigation Tools
 
-### Linux Authentication Log Investigation
+### 5. Commands and Investigation Tools
 
-```bash
-sudo tail -f /var/log/auth.log
-```
+##### Linux Authentication Log Investigation
 
-Used to monitor authentication-related events on Ubuntu systems.
+"sudo tail -f /var/log/auth.log" was used to monitor authentication-related events on Ubuntu systems.
 
-### Wazuh Agent Log Investigation
+##### Wazuh Agent Log Investigation
 
-```bash
-sudo tail -f /var/ossec/logs/ossec.log
-```
+"sudo tail -f /var/ossec/logs/ossec.log" was used to inspect Wazuh agent operational logs.
 
-Used to inspect Wazuh agent operational logs.
+##### Windows Service Verification (Powershell)
 
-### Windows Service Verification
+"Get-Service WazuhSvc" was used to verify the Windows Wazuh agent service status.
 
-```powershell
-Get-Service WazuhSvc
-```
-
-Used to verify the Windows Wazuh agent service status.
-
-### Windows Event Investigation
+##### Windows Event Investigation
 
 Windows Event Viewer was used to inspect Security logs and investigate Event ID 4625.
 
-### Wazuh Dashboard
+##### Wazuh Dashboard
 
 The dashboard was used to review generated alerts, examine event details and investigate endpoint security activities.
 
-## 6. Screenshots and Evidence
+### Screenshots and Evidence
 
 The following evidence will be included:
 
 1. SSH authentication failure events.
+
 2. Wazuh alerts for Linux authentication activity.
+
 3. File Integrity Monitoring checksum-change alert.
+
 4. File deletion alert.
+
 5. Windows Event ID 4625.
+
 6. Windows Security events displayed in Wazuh.
+
 7. Security event-log monitoring evidence.
+
 8. Security_Backup.evtx backup evidence, where appropriate.
 
 All screenshots should represent actual activities performed in the lab.
 
 ## 7. Findings and Observations
 
-The threat simulation exercises demonstrated that Wazuh can provide visibility into suspicious activities occurring across monitored endpoints.
+### Findings:
 
-The Linux authentication investigation provided evidence of unsuccessful SSH login attempts.
+1. The threat simulation exercises demonstrated that Wazuh can provide visibility into suspicious activities occurring across monitored endpoints.
 
-File Integrity Monitoring generated alerts relating to file deletion and checksum changes.
+2. The Linux authentication investigation provided evidence of unsuccessful SSH login attempts.
 
-Windows Security Event ID 4625 provided evidence of failed authentication attempts on the Windows endpoint.
+3. File Integrity Monitoring generated alerts relating to file deletion and checksum changes.
+
+4. Windows Security Event ID 4625 provided evidence of failed authentication attempts on the Windows endpoint.
 
 The exercises demonstrated the importance of correlating endpoint security events with system logs during investigations.
 
-## 8. Recommendations
+### Recommendations:
 
-- Monitor repeated authentication failures.
-- Implement strong password policies.
-- Enable multi-factor authentication where possible.
-- Monitor critical directories using File Integrity Monitoring.
-- Investigate unexpected file modifications and deletions.
-- Protect Windows Security event logs.
-- Maintain backups of important security logs.
-- Configure appropriate alert thresholds.
-- Investigate suspicious activities promptly.
+1. Monitor repeated authentication failures.
 
-## 9. Lessons Learned
+2. Implement strong password policies.
+
+3. Enable multi-factor authentication where possible.
+
+4. Monitor critical directories using File Integrity Monitoring.
+
+5. Investigate unexpected file modifications and deletions.
+
+6. Protect Windows Security event logs.
+
+7. Maintain backups of important security logs.
+
+8. Configure appropriate alert thresholds.
+
+9. Investigate suspicious activities promptly.
+
+### Lessons Learned
 
 The exercises strengthened my practical understanding of security event generation, endpoint monitoring and threat detection.
 
@@ -212,10 +223,3 @@ I gained experience examining Linux authentication logs, investigating Windows S
 
 The exercises also improved my ability to interpret security evidence, understand MITRE ATT&CK techniques and approach suspicious activities from a SOC Analyst's perspective.
 
----
-
-**Project:** SIEM Deployment and Endpoint Monitoring
-
-**Section:** Threat Simulation and Security Testing
-
-**Focus Areas:** Threat Detection | Authentication Monitoring | File Integrity Monitoring | Windows Security | MITRE ATT&CK | SOC Operations
