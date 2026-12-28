@@ -80,64 +80,89 @@ Tools
  
 Important commands used during the lab included:
 
-Check IP configuration
-ip addr
+1. Check IP configuration:
 
-Test network connectivity
-ping 192.168.xx.x
+"ip addr"
 
-Check Docker containers
-docker ps
+2. Test network connectivity:
+   
+"ping 192.168.xx.x"
 
-View Docker container logs
-docker logs <container_name>
+3. Check Docker containers:
+   
+"docker ps"
+
+4. View Docker container logs:
+   
+"docker logs <container_name>"
   
-Check Wazuh agent status on Linux
-sudo systemctl status wazuh-agent
+5. Check Wazuh agent status on Linux:
 
-Check SSH service status
-sudo systemctl status ssh
+"sudo systemctl status wazuh-agent"
+
+6. Check SSH service status:
+
+"sudo systemctl status ssh"
 
 These commands helped with network troubleshooting, container monitoring, endpoint verification and service administration.
 
  Screenshots and Evidence
  
 Practical evidence will be documented in the Screenshots folder, including:
+
 Wazuh dashboard overview.
+
 Wazuh manager deployment.
+
 Connected Windows and Linux agents.
+
 Security event monitoring.
+
 Failed authentication alerts.
+
 File Integrity Monitoring events.
+
 Relevant terminal commands and outputs.
+
 Screenshots will demonstrate the actual configuration, monitoring and investigation activities performed during the project.
 
 Findings and Recommendations
 
-Findings
-The project demonstrated the importance of centralized security monitoring in identifying suspicious activities across multiple endpoints.
-The Wazuh platform successfully provided visibility into endpoint security events, including authentication failures and file integrity changes.
-The lab also demonstrated how security logs can support investigations by providing evidence of activities occurring within monitored systems.
+Findings:
 
-Recommendations
-Implement continuous endpoint monitoring.
-Investigate repeated authentication failures promptly.
-Apply strong password policies and multi-factor authentication.
-Regularly review Wazuh security alerts.
-Maintain secure configurations across Windows and Linux endpoints.
-Monitor critical files and directories for unauthorized changes.
-Establish incident response procedures.
-Regularly update operating systems and security tools.
+1. The project demonstrated the importance of centralized security monitoring in identifying suspicious activities across multiple endpoints.
+
+2. The Wazuh platform successfully provided visibility into endpoint security events, including authentication failures and file integrity changes.
+
+3. The lab also demonstrated how security logs can support investigations by providing evidence of activities occurring within monitored systems.
+
+Recommendations:
+
+1. Implement continuous endpoint monitoring.
+  
+2. Investigate repeated authentication failures promptly.
+
+3. Apply strong password policies and multi-factor authentication.
+
+4. Regularly review Wazuh security alerts.
+
+5. Maintain secure configurations across Windows and Linux endpoints.
+
+6.Monitor critical files and directories for unauthorized changes.
+
+7. Establish incident response procedures.
+
+8. Regularly update operating systems and security tools.
 
 Lessons Learned
 
 Through this project, I developed practical knowledge of SIEM deployment, endpoint integration, centralized log monitoring and security event investigation.
+
 I gained hands-on experience working with Wazuh, Docker, Ubuntu Linux, Windows endpoints and VirtualBox.
+
 The project strengthened my understanding of how SOC teams use SIEM solutions to monitor security events, identify suspicious behaviour and support incident response.
+
 It also improved my troubleshooting, analytical thinking, documentation and technical investigation skills.
 
-Project Category: Security Information and Event Management (SIEM)
-
-Focus Area: SOC Operations | Endpoint Monitoring | Threat Detection | Incident Investigation
 
 
