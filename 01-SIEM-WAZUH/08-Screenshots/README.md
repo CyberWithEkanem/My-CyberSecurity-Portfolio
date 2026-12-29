@@ -9,9 +9,9 @@ The screenshots demonstrate the practical activities performed during the projec
 ## 2. Evidence Checklist
 
 ### A. Wazuh Installation
-[ ] Wazuh Docker containers running.
-[ ] Wazuh dashboard successfully accessed.
-[ ] Wazuh Manager, Indexer and Dashboard operational.
+- [ ] Wazuh Docker containers running.
+- [ ] Wazuh dashboard successfully accessed.
+- [ ] Wazuh Manager, Indexer and Dashboard operational.
 
 ### B. Agent Deployment
 - [ ] Windows endpoint connected to Wazuh.
