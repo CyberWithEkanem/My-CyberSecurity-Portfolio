@@ -8,15 +8,23 @@ The investigation focused on Linux SSH/PAM authentication failures observed on a
 
 ### Incident Details
 
-| Incident type | SSH authentication failures |
-| Affected system | Ubuntu Linux endpoint |
-| Monitoring platform | Wazuh SIEM |
-| Detection source | Linux authentication logs |
-| Status | Investigated in lab |
-| Severity | Low |
-| Date and time | Insert timestamp from Wazuh |
-| Source IP address | 192.168.xx.6 |
-| Target username | 192.168.xx.5 |
+Incident type: SSH authentication failures 
+
+Affected system: Ubuntu Linux endpoint 
+
+Monitoring platform: Wazuh SIEM 
+
+Detection source: Linux authentication logs 
+
+Status: Investigated in lab 
+
+Severity: Low 
+
+Date and time: Insert timestamp from Wazuh 
+
+Source IP address: 192.168.xx.6 
+
+Target username: 192.168.xx.5 
 
 Important: Authentication failures do not automatically prove a successful attack. Repeated attempts may indicate password guessing or brute-force activity, but the event details must support that conclusion.
 
