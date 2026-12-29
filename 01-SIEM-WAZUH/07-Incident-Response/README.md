@@ -36,12 +36,17 @@ These events were relevant because repeated unsuccessful login attempts can indi
 
 The following evidence should be reviewed:
 
-- Wazuh alert description and rule ID.
-- Original authentication log.
-- Source IP address.
-- Target username.
-- Number and frequency of failed attempts.
-- Whether a successful login followed the failures.
+1. Wazuh alert description and rule ID.
+
+2. Original authentication log.
+
+3. Source IP address.
+
+4. Target username.
+
+5. Number and frequency of failed attempts.
+
+6. Whether a successful login followed the failures.
 
 ### Investigation and Analysis
 
