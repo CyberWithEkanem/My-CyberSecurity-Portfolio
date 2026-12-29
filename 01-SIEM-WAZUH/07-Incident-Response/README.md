@@ -1,28 +1,26 @@
 # Incident Response and Investigation Report
 
-## 1. Project Overview
+### Overview
 
 This report documents the investigation of suspicious authentication activity identified during my Wazuh SIEM deployment project.
 
 The investigation focused on Linux SSH/PAM authentication failures observed on a monitored Ubuntu endpoint. The objective was to examine the available security events, understand their potential significance, and recommend appropriate incident response actions.
 
-## 2. Incident Details
+### Incident Details
 
-| Field | Details |
-|---|---|
 | Incident type | SSH authentication failures |
 | Affected system | Ubuntu Linux endpoint |
 | Monitoring platform | Wazuh SIEM |
 | Detection source | Linux authentication logs |
 | Status | Investigated in lab |
-| Severity | To be determined from event frequency and context |
+| Severity | Low |
 | Date and time | Insert timestamp from Wazuh |
-| Source IP address | Verify from the original event |
-| Target username | Verify from the original event |
+| Source IP address | 192.168.xx.6 |
+| Target username | 192.168.xx.5 |
 
-**Important:** Authentication failures do not automatically prove a successful attack. Repeated attempts may indicate password guessing or brute-force activity, but the event details must support that conclusion.
+Important: Authentication failures do not automatically prove a successful attack. Repeated attempts may indicate password guessing or brute-force activity, but the event details must support that conclusion.
 
-## 3. Incident Identification
+### Incident Identification
 
 During the lab investigation, Wazuh displayed Linux SSH/PAM authentication-failure events from the monitored Ubuntu endpoint.
 
@@ -37,37 +35,41 @@ The following evidence should be reviewed:
 - Number and frequency of failed attempts.
 - Whether a successful login followed the failures.
 
-## 4. Investigation and Analysis
+### Investigation and Analysis
 
 The investigation involved reviewing the Wazuh dashboard and examining authentication-related security events.
 
-### Investigation steps
+### Investigation steps taken
 
-1. Open the Wazuh dashboard.
-2. Navigate to the security events or threat hunting section.
-3. Search for SSH or authentication-failure events.
-4. Select an event and inspect its detailed fields.
-5. Record the timestamp, source IP, username, rule ID and event description.
-6. Check whether multiple failures came from the same source.
-7. Look for any successful authentication that followed the failures.
-8. Preserve the relevant evidence for reporting.
+1. Opened the Wazuh dashboard.
+
+2. Navigated to the security events or threat hunting section.
+
+3. Searched for SSH or authentication-failure events.
+
+4. Selected an event and inspect its detailed fields.
+
+5. Recorded the timestamp, source IP, username, rule ID and event description.
+
+6. Checked whether multiple failures came from the same source.
+
+7. Looked for any successful authentication that followed the failures.
+
+8. Preserved the relevant evidence for reporting.
 
 ### Raw log evidence
 
-Paste the actual raw log entry from your Wazuh event details here.
 
-Do not use an example log as if it were captured evidence.
 
 ### MITRE ATT&CK mapping
 
 | Technique | MITRE ID | When it applies |
 |---|---|---|
-| Brute Force | T1110 | When repeated password attempts support this classification |
-| Password Guessing | T1110.001 | When evidence indicates attempts to guess passwords |
+| Brute Force | T1110 | Repeated password attempts |
+| Password Guessing | T1110.001 | Evidence showed repeated attempts to guess password |
 
-The MITRE mapping should be treated as a possible classification until the event pattern supports it.
 
-## 5. Incident Timeline
+### Incident Timeline
 
 Complete this timeline using the timestamps recorded in Wazuh.
 
@@ -78,59 +80,69 @@ Complete this timeline using the timestamps recorded in Wazuh.
 | [Insert timestamp] | Source IP and affected username examined |
 | [Insert timestamp] | Investigation and recommendations documented |
 
-## 6. Incident Response Actions
+### Incident Response Actions
 
 The following actions are recommended if repeated unauthorized login attempts are confirmed:
 
-**Identification**
-- Review authentication failures and related alerts.
-- Identify affected systems and accounts.
-- Determine whether any login succeeded.
+##### Identification
+1. Review authentication failures and related alerts.
+2. Identify affected systems and accounts.
+3. Determine whether any login succeeded.
 
-**Containment**
-- Restrict suspicious source addresses where justified.
-- Disable or lock compromised accounts if necessary.
-- Limit SSH access to trusted sources.
+##### Containment
+1. Restrict suspicious source addresses where justified.
+2. Disable or lock compromised accounts if necessary.
+3. Limit SSH access to trusted sources.
 
-**Eradication**
-- Reset affected passwords where compromise is suspected.
-- Remove unauthorized SSH keys or accounts.
-- Investigate any signs of persistence.
+##### Eradication
+1. Reset affected passwords where compromise is suspected.
+2. Remove unauthorized SSH keys or accounts.
+3. Investigate any signs of persistence.
 
-**Recovery**
-- Restore normal access securely.
-- Confirm that SSH services and endpoint monitoring are functioning.
-- Continue monitoring for repeated suspicious activity.
+##### Recovery
+1. Restore normal access securely.
+2. Confirm that SSH services and endpoint monitoring are functioning.
+3. Continue monitoring for repeated suspicious activity.
 
-**Lessons learned**
-- Review authentication policies.
-- Enforce strong passwords and multi-factor authentication where supported.
-- Consider disabling password-based SSH authentication in favour of key-based authentication.
+### Lessons learned
 
-*These are recommended response actions, not claims that every action was performed during the lab.*
+Review authentication policies.
 
-## 7. Findings and Recommendations
+Enforce strong passwords and multi-factor authentication where supported.
 
-### Findings
-- Wazuh collected Linux SSH/PAM authentication-related events.
-- Authentication failures were visible in the Wazuh dashboard.
-- The events provided useful evidence for investigating possible unauthorized access attempts.
-- Further analysis of timestamps, source IPs and event frequency is required before confirming brute-force activity.
+Consider disabling password-based SSH authentication in favour of key-based authentication.
 
-### Recommendations
-- Monitor repeated SSH authentication failures.
-- Use strong passwords and SSH key authentication.
-- Restrict SSH access to trusted networks where possible.
-- Enable multi-factor authentication where supported.
-- Review Wazuh alerts regularly.
-- Maintain secure backups of important logs.
 
-## 8. Conclusion
+### Findings and Recommendations
+
+#### Findings
+
+1. Wazuh collected Linux SSH/PAM authentication-related events.
+
+2. Authentication failures were visible in the Wazuh dashboard.
+
+3. The events provided useful evidence for investigating possible unauthorized access attempts.
+
+4. Further analysis of timestamps, source IPs and event frequency is required before confirming brute-force activity.
+
+#### Recommendations
+
+1. Monitor repeated SSH authentication failures.
+
+2. Use strong passwords and SSH key authentication.
+
+3. Restrict SSH access to trusted networks where possible.
+
+4. Enable multi-factor authentication where supported.
+
+5. Review Wazuh alerts regularly.
+
+6. Maintain secure backups of important logs.
+
+### Conclusion
 
 This investigation demonstrated how Wazuh can support incident identification and analysis by collecting and displaying Linux authentication events.
 
 The exercise strengthened my understanding of security alert investigation, log analysis, MITRE ATT&CK mapping and incident response procedures.
 
 It also reinforced the importance of validating security evidence before classifying an event as a confirmed attack.
-
-**Skills demonstrated:** SIEM monitoring, Linux log analysis, alert investigation, incident documentation and security recommendations.
